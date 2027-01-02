@@ -19,7 +19,7 @@ binds {
 
     // ─── Shell ───
     // Optional: uncomment to enable.
-    // Settings pages: appearance, wallpaper, display, arrange, system, mouse, keyboard, timezone, lock, information, manual
+    // Settings pages: appearance, wallpaper, information, manual, display, arrange, system, mouse, keybinds, password, security, fingerprints, enroll, lock, keyboard, time, timezone, updates
     // Mod+Shift+Comma                     repeat=false hotkey-overlay-title="Open Display Settings" { spawn "qs" "-c" "pond-shell" "ipc" "call" "settings" "open" "display"; }
     // Mod+Shift+A                         repeat=false hotkey-overlay-title="Open Appearance Settings" { spawn "qs" "-c" "pond-shell" "ipc" "call" "settings" "open" "appearance"; }
     // Mod+Shift+W                         repeat=false hotkey-overlay-title="Open Wallpaper Settings" { spawn "qs" "-c" "pond-shell" "ipc" "call" "settings" "open" "wallpaper"; }
